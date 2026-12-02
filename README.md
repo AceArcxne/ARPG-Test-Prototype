@@ -5,6 +5,7 @@ Player movement:
 - Left Shift: sprint
 - Ctrl: dodge
 - Left Click: attack
+- Spacebar: Interact
 
 Enemy combat
 Enemy spawning
@@ -13,4 +14,4 @@ Keys and doors
 Healthbar
 
 There is no real goal in this prototype, it's just a feature test. You can walk out of bounds when unlocking the door at the top left of the room you start in.
-Enemies will continue to spawn within the set range of the room.
+
